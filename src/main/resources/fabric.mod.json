@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "backrooms",
+	"version": "${version}",
+	"name": "The Backrooms",
+	"description": "Noclip out of reality into the endless, evenly-lit Backrooms. Adds six infinite liminal-space dimensions (Levels 0, 1, 2, 37, Fun and !). The unsettling flat lighting is produced entirely by custom dimensions and fog biomes, so NO shader is required — it works on macOS out of the box.",
+	"authors": [
+		"The Backrooms Mod contributors"
+	],
+	"contact": {
+		"homepage": "https://github.com/darkerapple/backrooms",
+		"sources": "https://github.com/darkerapple/backrooms"
+	},
+	"license": "MIT",
+	"icon": "assets/backrooms/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.backrooms.Backrooms"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.15.0",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {}
+}
