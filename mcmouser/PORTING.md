@@ -68,14 +68,14 @@ to confirm these resolve, so verify against
 
 | Thing | Value | Note |
 |-------|-------|------|
-| `minecraft_version` | `26.2.1` | If Loom can't resolve it (not in Mojang's version manifest yet), use `26.2`. |
+| `minecraft_version` | `26.2` | The 26.2 drop; the mod also runs on any later 26.2.x hotfix. |
 | `loader_version` | `0.18.4` | Latest stable line reported for 26.x. |
 | `fabric_version` | `0.152.1+26.2` | Fabric API for the 26.2 drop. |
 | `fabric-loom` plugin | `1.11-SNAPSHOT` | Needs to be a Loom that supports 26.x; bump if newer. |
 | Gradle wrapper | `8.14.3` | Bumped from the 8.8 wrapper reused from the parent repo (too old for Loom 1.11). |
 | Java | `21` | 26.x runs on Java 21 (was Java 17 for 1.21.9's toolchain settings). |
 
-`fabric.mod.json` declares `version 26.2.1-fabric-1.0.0`, `depends.minecraft >=26.2`,
+`fabric.mod.json` declares `version 26.2-fabric-1.0.0`, `depends.minecraft >=26.2`,
 `depends.java >=21`.
 
 ## Other notes

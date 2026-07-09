@@ -30,7 +30,7 @@ cd mcmouser
 ./gradlew build
 ```
 
-The finished jar will be at `build/libs/mcmouser-26.2.1-fabric-1.0.0.jar`.
+The finished jar will be at `build/libs/mcmouser-26.2-fabric-1.0.0.jar`.
 
 ## Installing (for players)
 
