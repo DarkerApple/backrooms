@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "mcmouser",
+  "version": "${version}",
+  "name": "McMouser",
+  "description": "Client-side mouse fixes for macOS: disables the long-press right-click input quirk and lets horizontal trackpad scrolling drive the hotbar.",
+  "authors": [
+    "virb3"
+  ],
+  "contact": {},
+  "license": "All rights reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "me.virb3.mcmouser.client.McMouserClient"
+    ],
+    "main": [
+      "me.virb3.mcmouser.McMouser"
+    ]
+  },
+  "mixins": [
+    "mcmouser.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": ">=26.2",
+    "java": ">=21"
+  }
+}
